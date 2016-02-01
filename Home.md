@@ -1,6 +1,6 @@
 Welcome to the probable-engine wiki!
 
-Probable Engine is a piece of web-based rental software.
+Probable Engine is a piece of web-based rental control software.
 
 Items have multiple reservations, defining the days and users they are reserved for.
 Items have 1 type, each type having its own associated daily fee.
