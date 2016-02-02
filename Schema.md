@@ -24,6 +24,7 @@
 - amount_per_day
 
 #####IncidentalType
+- name
 - description
 - base
 - modifier_amount
