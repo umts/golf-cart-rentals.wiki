@@ -1,18 +1,16 @@
-RentableItem
+#####RentableItem
 - name
 - active
 - rentable_type
 - reservations
 - in_use
 
-
-RentableType
+#####RentableType
 - name
 - current_rate
 - responsibilities
 
-
-Reservation
+#####Reservation
 - reservation_status
 - start_date
 - end_date
@@ -21,33 +19,28 @@ Reservation
 - fee_schedule
 - incurred_incidentals
 
-
-FeeSchedule
+#####FeeSchedule
 - base_amount
 - amount_per_day
 
-
-IncidentalType
+#####IncidentalType
 - description
 - base
 - modifier_amount
 - modifier_description
 
-
-IncurredIncidental
+#####IncurredIncidental
 - reservation
 - incidental_type
 - times_modified
 - extra_fee
 - notes
 
-
-ReservationStatus (reserved, checked out, checked in, maintenance)
+#####ReservationStatus (reserved, checked out, checked in, maintenance)
 - name
 - description
 
-
-User
+#####User
 - name
 - phone
 - email
@@ -56,18 +49,15 @@ User
 - groups
 - department_head?
 
-
-Department
+#####Department
 - name
 - users
 - rentable_types
 
-
-Group
+#####Group
 - name
 - permissions
 
-
-Permission
+#####Permission
 - controller
 - action
