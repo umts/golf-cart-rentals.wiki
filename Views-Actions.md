@@ -1,4 +1,4 @@
-home
+Home
 - show calendar (weekly, monthly, daily views)
   - default: users current rented items
   - type drop down:
@@ -14,37 +14,29 @@ home
       - all available
       - all in-use
 
-
-
-new Reservation
+New Reservation
 - drop down for RentableType
   - calendar showing available dates for given item
     - select start_date
     - show available contiguous end_dates after start_date
     - disclaimer listing responsibilities for this item type
 
-create Reservation
+Create Reservation
 - within transaction
   - if rentable_item with requested availability exists
     - create rental object for it with requested date range
   - else return error
 
-delete Reservation
+Delete Reservation
 - only allowable until day of?
 
-
-
-rental report
+Rental Report
 - table showing all rentals/user info for a given date range
 
+Check out/in reservation
+- set reservation_status appropriately
 
-
-check out/in RentableItem
-- set in_use on rentable_item appropriately
-
-
-
-admin only:
+Admin only:
 - new/edit/destroy Department
 - new/edit/destroy User
 - new/edit/destroy Group
