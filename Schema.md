@@ -3,7 +3,6 @@
 - active
 - rentable_type
 - reservations
-- in_use
 
 #####RentableType
 - name
