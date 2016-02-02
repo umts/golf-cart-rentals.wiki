@@ -38,8 +38,4 @@
 - set reservation_status appropriately
 
 ###Admin only
-- new/edit/destroy Department
-- new/edit/destroy User
-- new/edit/destroy Group
-- new/edit/destroy RentableType
-- new/edit/destroy RentableItem
+- new/edit/destroy all objects
