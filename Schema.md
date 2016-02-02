@@ -8,6 +8,7 @@
 - name
 - current_rate
 - responsibilities
+- fee_schedule
 
 #####Reservation
 - reservation_status
