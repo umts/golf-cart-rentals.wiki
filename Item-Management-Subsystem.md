@@ -27,17 +27,19 @@ This will be the underlying item management that this and other apps can interac
 - app
 - item
 
-list_items(type_id) -> items{reservations}
+***
+
+#####list_items(type_id) -> items{reservations}
 - lists all items with their reservations for the given type
 
-list_available(type_id,start_date,end_date) -> items{reservations}
+#####list_available(type_id,start_date,end_date) -> items{reservations}
 - list all items w/out reservations between given dates
 
-create_reservation(type_id,start_date,end_date) -> reservation
+#####create_reservation(type_id,start_date,end_date) -> reservation
 - create a reservation for the given type and dates
 
-get_reservation(reservation_id) -> reservation
+#####get_reservation(reservation_id) -> reservation
 - return a specific reservation
 
-cancel_reservation(reservation_id) -> success
+#####cancel_reservation(reservation_id) -> success
 - delete a specific reservation
