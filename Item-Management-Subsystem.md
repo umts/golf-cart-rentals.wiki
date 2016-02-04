@@ -36,5 +36,8 @@ list_available(type_id,start_date,end_date) -> items{reservations}
 create_reservation(type_id,start_date,end_date) -> reservation
 - create a reservation for the given type and dates
 
+get_reservation(reservation_id) -> reservation
+- return a specific reservation
+
 cancel_reservation(reservation_id) -> success
 - delete a specific reservation
