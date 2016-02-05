@@ -2,7 +2,6 @@ This will be the underlying item management that this and other apps can interac
 
 #####Items
 - id
-- name
 - type
 - reservations
 
@@ -13,13 +12,20 @@ This will be the underlying item management that this and other apps can interac
 #####Apps
 - id
 - name
+- type_accesses
 - permissions
 
-#####Permissions
+#####TypeAccesses
 - id
 - type
 - read?
 - write?
+
+#####Permissions
+- id
+- controller
+- action
+- id_field
 
 #####Reservations
 - id
