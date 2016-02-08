@@ -1,7 +1,7 @@
 #####Rental
 - rental_status
-- start_date
-- end_date
+- checked_out_datetime
+- checked_in_datetime
 - user
 - fee_schedule
 - incurred_incidentals
