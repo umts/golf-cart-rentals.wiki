@@ -1,4 +1,5 @@
 ###Home
+- query item management subsystem for items
 - show calendar (weekly, monthly, daily views)
   - default: users current rented items
   - type drop down:
@@ -16,8 +17,9 @@
 
 ###Reservations
 #####New
-- drop down for RentableType
-  - calendar showing available dates for given item
+- drop down for RentalType
+  - query item management for reservations on that type
+  - show calendar with available dates for given item type
     - select start_date
     - show available contiguous end_dates after start_date
     - disclaimer listing responsibilities for this item type
