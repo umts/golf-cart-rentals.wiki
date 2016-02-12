@@ -24,7 +24,7 @@
 - extra_fee
 - notes
 
-#####ReservationStatus (reserved, checked out, checked in)
+#####ReservationStatus (reserved, checked_out, checked_in, inspected, available)
 - name
 - description
 
