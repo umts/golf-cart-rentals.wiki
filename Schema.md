@@ -1,5 +1,6 @@
 #####Rental
-- reservation_id (from API, might change or include other fields from API. will be fleshed out after incorporating API from transit)
+- reservation_id
+  - from API, might change or include other fields from API. will be fleshed out after incorporating API from transit
 - rental_status
 - checked_out_datetime
 - checked_in_datetime
@@ -51,5 +52,6 @@
 - action
 
 #####ItemType
-- item_type_id (from API, might change or include other fields from API. will be fleshed out after incorporating API from transit)
+- item_type_id
+  - from API, might change or include other fields from API. will be fleshed out after incorporating API from transit
 - name
