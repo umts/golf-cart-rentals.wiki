@@ -2,10 +2,7 @@
 - reservation_id
   - from API, might change or include other fields from API. will be fleshed out after incorporating API from transit
 - rental_status
-- checked_out_datetime
-- checked_in_datetime
 - user
-- fee_schedule
 - incurred_incidentals
 
 #####FeeSchedule
