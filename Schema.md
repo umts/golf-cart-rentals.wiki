@@ -23,7 +23,7 @@
 - reservation
 - incidental_type
 - times_modified
-- adjustment
+- extra_fee
 - notes
 
 #####ReservationStatus (reserved, checked_out, checked_in, inspected, available)
