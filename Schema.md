@@ -48,3 +48,6 @@
 #####Permission
 - controller
 - action
+
+#####ItemType
+- name
