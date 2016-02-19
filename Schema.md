@@ -48,7 +48,6 @@
 - spire
 - department
 - groups
-- department_head?
 
 #####Department
 - name
