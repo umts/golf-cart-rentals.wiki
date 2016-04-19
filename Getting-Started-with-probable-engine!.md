@@ -5,9 +5,9 @@
 Setting this project up can be fairly complicated because it heavily relies on its sister project aggresive-epsilon. In fact tests won't even pass unless you have this project already running.
 
 ## Step 1 - Downloading the project
-Download aggressive-epsilon to your documents folder:
+* Download aggressive-epsilon to your documents folder:
 `git clone https://github.com/umts/aggressive-epsilon.git`
-Download probable-engine (this project) as well:
+* Download probable-engine (this project) as well:
 `git clone https://github.com/umts/probable-engine.git`
 
 ## Step 2 - Databases
