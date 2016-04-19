@@ -12,9 +12,9 @@ Setting this project up can be fairly complicated because it heavily relies on i
 
 ## Step 2 - Databases
 * Make the following databases.
-** `aggressive_epsilon_test` 
-** `aggressive_epsilon_development`
-** `probabledev`
-** `probabletest`
++ `aggressive_epsilon_test` 
++ `aggressive_epsilon_development`
++ `probabledev`
++ `probabletest`
 * cd into the aggresive-epsilon project folder.
 * Run a quick `rake db:seed` to set up the initial database for aggresive-epsilon.
