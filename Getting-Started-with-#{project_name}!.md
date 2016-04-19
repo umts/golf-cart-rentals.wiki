@@ -1,2 +1,0 @@
-~~For test and development environments an api server is expected to be running at port 3001.~~
-It actually runs at https://aggressive-epsilon.heroku.com but you shouldn't need to configure anything extra for this to work.
