@@ -11,5 +11,10 @@ Setting this project up can be fairly complicated because it heavily relies on i
 `git clone https://github.com/umts/probable-engine.git`
 
 ## Step 2 - Databases
-cd into the aggresive-epsilon project folder.
-Run a quick `rake db:seed` to set up the initial database for aggresive-epsilon.
+* Make the following databases.
+** `aggressive_epsilon_test` 
+** `aggressive_epsilon_development`
+** `probabledev`
+** `probabletest`
+* cd into the aggresive-epsilon project folder.
+* Run a quick `rake db:seed` to set up the initial database for aggresive-epsilon.
