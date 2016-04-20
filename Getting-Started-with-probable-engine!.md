@@ -23,7 +23,7 @@ Setting this project up can be fairly complicated because it heavily relies on i
 * run a `bundle exec rake db:seed` here as well
 
 ## Step 3 - Configuring the api for probable-engine
-* There are 3 notable files here:
+* There are 3 notable files for this section:
    + `config/environments/development.rb` Where the api url for development environment lives.
    + `config/environments/test.rb` likewise but for the test environment.
    + `config/inventory_api_keys.skel.yml` the skeleton for the api keys.
@@ -33,5 +33,3 @@ Setting this project up can be fairly complicated because it heavily relies on i
 ## Step 4 - Start aggresive-epsilon
 * enter your aggressive-epsilon directory
 * Force the port to be 4000 rather than the default 3000; `rails s --port 4000`
-
-
