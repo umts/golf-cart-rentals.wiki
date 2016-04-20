@@ -24,6 +24,14 @@ Setting this project up can be fairly complicated because it heavily relies on i
 
 ## Step 3 - Configuring the api for probable-engine
 * There are 3 notable files here:
-   * `config/environments/development.rb` Where the api url for development environment lives.
-   * `config/environments/test.rb` likewise but for the test environment.
-   * `config/inventory_api_keys.yml` where the api_keys reside for each environment.
+   + `config/environments/development.rb` Where the api url for development environment lives.
+   + `config/environments/test.rb` likewise but for the test environment.
+   + `config/inventory_api_keys.skel.yml` the skeleton for the api keys.
+* Rename `config/inventory_api_keys.skel.yml` to `config/inventory_api_keys.yml`
+   + change the keys for `development` and `test` environments in `config/inventory_api_keys.yml` to the one that was generated during the seed.
+
+## Step 4 - Start aggresive-epsilon
+* enter your aggressive-epsilon directory
+* Force the port to be 4000 rather than the default 3000; `rails s --port 4000`
+
+
