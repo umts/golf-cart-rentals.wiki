@@ -29,7 +29,7 @@ Setting this project up can be fairly complicated because it heavily relies on i
    + `config/inventory_api_keys.skel.yml` the skeleton for the api keys.
 * Rename `config/inventory_api_keys.skel.yml` to `config/inventory_api_keys.yml`
    + change the keys for `development` and `test` environments in `config/inventory_api_keys.yml` to the one that was generated during the seed.
-
+* You may change the api url in the two environment config files, or you may leave it as its default, be sure to include `v1` at the end of the url
 ## Step 4 - Start aggresive-epsilon
 * enter your aggressive-epsilon directory
 * Force the port to be 4000 rather than the default 3000; `rails s --port 4000`
