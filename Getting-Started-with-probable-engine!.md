@@ -1,8 +1,3 @@
-# The lazy man's shortcut to setting up the api
-This will run the api on the staging server.
-* rename `config/environments/test.travis.yml` to `config/environments/test.yml`
-* rename `config/environments/development.travis.yml` to `config/environments/development.yml`
-
 
 # Overview
 Setting this project up can be fairly complicated because it heavily relies on its sister project aggresive-epsilon. In fact tests won't even pass unless you have this project already running.
@@ -37,3 +32,11 @@ Setting this project up can be fairly complicated because it heavily relies on i
 ## Step 4 - Start aggresive-epsilon
 * enter your aggressive-epsilon directory
 * Force the port to be 4000 rather than the default 3000; `rails s --port 4000`
+
+
+# The lazy man's shortcut to setting up the api
+Did that stuff above look to complicated? This will run the api on the staging server.
+* rename `config/environments/test.travis.yml` to `config/environments/test.yml`
+* rename `config/environments/development.travis.yml` to `config/environments/development.yml`
+
+
