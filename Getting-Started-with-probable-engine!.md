@@ -18,8 +18,12 @@ Setting this project up can be fairly complicated because it heavily relies on i
    + `probabletest`
 * cd into the aggresive-epsilon project folder.
 * Run a quick `bundle exec rake db:seed` to set up the initial database for aggresive-epsilon.
-   + Notice your local api will print out at the end, this is critical for making queries to the database. Copy it for later use.
+   + Notice your local `api_key` will print out at the end, this is critical for making queries to the database. Copy it for later use.
 * Back out into the folder above aggresive-epsilion and head into probable engine
 * run a `bundle exec rake db:seed` here as well
 
-## Step 3 - 
+## Step 3 - Configuring the api for probable-engine
+* There are 3 notable files here:
+   * `config/environments/development.rb` Where the api url for development environment lives.
+   * `config/environments/test.rb` likewise but for the test environment.
+   * `config/inventory_api_keys.yml` where the api_keys reside for each environment.
