@@ -1,0 +1,1 @@
+Remember there is a `mock_rental` factory which is a shallow rental which will not save to aggressive-epsilon and will not be granted a valid `reservation_id`. However it will reduce test time by eliminating an api call.
