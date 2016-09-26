@@ -36,12 +36,9 @@ Setting this project up can be fairly complicated because it heavily relies on i
 
 
 ________________________________________________________________
-# The lazy man's shortcut to setting up the api 
-```html
-<span style="color:red;">this is currently inoperable</span>
-```
+~~# The lazy man's shortcut to setting up the api 
 Did that stuff above look to complicated? This will run the api on the staging server.
 * rename `config/environments/test.travis.yml` to `config/environments/test.yml`
-* rename `config/environments/development.travis.yml` to `config/environments/development.yml`
+* rename `config/environments/development.travis.yml` to `config/environments/development.yml`~~
 
 
