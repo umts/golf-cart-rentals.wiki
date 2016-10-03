@@ -40,5 +40,6 @@ ________________________________________________________________
 Did that stuff above look to complicated? This will run the api on the staging server.
 * rename `config/environments/test.travis.yml` to `config/environments/test.yml`
 * rename `config/environments/development.travis.yml` to `config/environments/development.yml`
+* reseed the database (it configures the remote one as well) `rake db:reset`
 
 
